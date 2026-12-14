@@ -2,7 +2,9 @@
 Writes the entry picture (1024x1024 JPEG bytes) to /output/entry.png."""
 import base64
 import os
+import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from image_data import DATA
 
 
